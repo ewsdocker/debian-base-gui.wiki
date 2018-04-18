@@ -86,3 +86,4 @@ Alternatively, a more robust and secure solution, such as *x11docker* and *x11do
 
 Read the license at https://github.com/ewsdocker/debian-base-gui/wiki/License  
 ____  
+[debian-base-gui&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-base-gui/wiki/debian-base-gui)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Docker Tags](https://github.com/ewsdocker/debian-base-gui/wiki/DockerTags)  

@@ -23,3 +23,5 @@ The following Wiki pages are available:
   - [GitHub Source](https://github.com/ewsdocker/debian-base-gui)  
     + Source for **ewsdocker/debian-base-gui**.  
 
+____  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki/debian-base-gui)  

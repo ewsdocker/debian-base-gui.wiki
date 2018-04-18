@@ -10,12 +10,12 @@ The following command will create a docker container named *gui* and start a con
                -v /etc/localtime:/etc/localtime:ro \
                --rm \
                --name=gui \
-           earthwalksoftware/debian-base-gui /bin/bash  
+           ewsdocker/debian-base-gui /bin/bash  
 
 ______  
 ### Docker RUN options  
 
-The following settings are (the minimum) required docker RUN options for all containers created using, or deriving *FROM*, the *earthwalksoftware/debian-base-gui* docker image:  
+The following settings are (the minimum) required docker RUN options for all containers created using, or deriving *FROM*, the **ewsdocker/debian-base-gui** docker image:  
 
 #### Environment variables  
 
@@ -67,7 +67,7 @@ The following locale is automatically created in the image:
     locale-gen en_US
     update-locale LANG=C.UTF-8 LC_MESSAGES=POSIX   
     
-This setting may be changed in the Dockerfile (using the RUN command) when building a new container from the *earthwalksoftware/debian-base-gui* image,  
+This setting may be changed in the Dockerfile (using the RUN command) when building a new container from the **ewsdocker/debian-base-gui** image,  
 
 ------  
 ### Security concerns  
@@ -82,8 +82,6 @@ Alternatively, a more robust and secure solution, such as *x11docker* and *x11do
   https://github.com/mviereck/x11docker  
 
 ------  
-### Licensed by Academic Free License v 3.0  
-
-Read the license at https://github.com/ewsdocker/debian-base-gui/wiki/License  
+### [Licensed by Academic Free License v 3.0](https://github.com/ewsdocker/debian-base-gui/wiki/LICENSE)  
 ____  
 [debian-base-gui&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-base-gui/wiki/debian-base-gui)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Docker Tags](https://github.com/ewsdocker/debian-base-gui/wiki/DockerTags)  

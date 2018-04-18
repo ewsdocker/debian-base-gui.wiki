@@ -1,12 +1,7 @@
 ## ewsdocker/debian-base-gui
 **ewsdocker/debian-base-gui** builds upon [ewsdocker/debian-base](https://hub.docker.com/r/ewsdocker/debian-base/) to include basic X11 client graphics packages to leverage the docker host's display.  
 
-A docker image for [ewsdocker/debian-base-gui](https://hub.docker.com/r/ewsdocker/debian-base-gui/) is available from [ewsdocker](https://hub.docker.com/r/ewsdocker).  
-
-______  
-### Docker Tags  
-
-**docker pull** will pull the **latest** image by default, but you can specify other versions (or tags) in the Docker **Tags** link, above.  For a description of how the debian-base-gui tags work, go to the [Docker Tags](https://github.com/ewsdocker/debian-base-gui/wiki/Docker-Tags) page of the [ewsdocker/debian-base-gui Wiki](https://github.com/ewsdocker/debian-base-gui/wiki).  
+A docker image for [ewsdocker/debian-base-gui](https://hub.docker.com/r/ewsdocker/debian-base-gui/) is available from [ewsdocker](https://hub.docker.com/r/ewsdocker).  The source for **ewsdocker/debian-base-gui** can be found by pressing the [<>Code](https://github.com/ewsdocker/debian-base-gui) button at the top of the page.
 
 ______  
 ### Packages  

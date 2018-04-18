@@ -6,11 +6,7 @@ A docker image for [ewsdocker/debian-base-gui](https://hub.docker.com/r/ewsdocke
 ______  
 ### Docker Tags  
 
-**docker pull** will pull the **latest** image by default, but you can specify other versions (or tags) in the Docker **Tags** link, above.  For a description of how the debian-base-gui tags work, go to the [Docker Tags](https://github.com/ewsdocker/debian-base-gui/wiki/Docker-Tags) page of the [ewsdocker debian-base-gui Wiki](https://github.com/ewsdocker/debian-base-gui/wiki).  
-
-----  
-
-**Read more** about **ewsdocker/debian-base-gui** at [ewsdocker debian-base-gui Wiki](https://github.com/ewsdocker/debian-base-gui/wiki).  
+**docker pull** will pull the **latest** image by default, but you can specify other versions (or tags) in the Docker **Tags** link, above.  For a description of how the debian-base-gui tags work, go to the [Docker Tags](https://github.com/ewsdocker/debian-base-gui/wiki/Docker-Tags) page.  
 
 ______  
 

@@ -22,6 +22,34 @@ The following table shows the relationship between the current **Docker Tag** _n
   <tbody>
     <tr>
       <td>latest</td>
+      <td>3.0.2</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td>3.0.2</td>
+      <td>3.0.2</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td>3.0.1</td>
+      <td>3.0.1</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td>stable</td>
+      <td>3.0.0</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td>9.4</td>
+      <td>9.4</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td colspan=3>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>latest</td>
       <td>2.0.1</td>
       <td>9.3</td>
     </tr>
@@ -59,6 +87,4 @@ The following table shows the relationship between the current **Docker Tag** _n
 **NOTES**:  
   - The GitHub **Master** branch is the source for the Docker **latest** tag.  
   - The **highest numbered** Docker tag (e.g. - _2.0.0_) is the same as the Docker **latest** tag.  
-  - The **9.2** tag is the same as the **1.0.1** tag. 
-  - The **9.3** tag is the same as the **2.0.0** tag.
 

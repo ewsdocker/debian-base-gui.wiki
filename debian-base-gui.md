@@ -15,7 +15,6 @@ Among the additional packages are
   <li><b>hicolor-icon-theme</b></li>
   <li><b>libdbus-glib-1-2</b></li>
   <li><b>libglib2.0</b></li>
-  <li><b>libstdc++6</b></li>
   <li><b>libx11-xcb-dev</b></li>
   <li><b>libx11-xcb1</b></li>
   <li><b>libxrender1</b></li>

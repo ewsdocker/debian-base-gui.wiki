@@ -10,7 +10,7 @@ ______
 
 ----  
 
-**Read more** about **ewsdocker/debian-base-gui** at [Eewsdocker debian-base-gui Wiki](https://github.com/ewsdocker/debian-base-gui/wiki).  
+**Read more** about **ewsdocker/debian-base-gui** at [ewsdocker debian-base-gui Wiki](https://github.com/ewsdocker/debian-base-gui/wiki).  
 
 ______  
 

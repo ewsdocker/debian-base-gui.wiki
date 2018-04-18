@@ -1,5 +1,5 @@
 ## ewsdocker/debian-base-gui
-**ewsdocker/debian-base-gui** builds upon **ewsdocker/debian-base** to include basic X11 client graphics packages to leverage the docker host's display.  
+**ewsdocker/debian-base-gui** builds upon [ewsdocker/debian-base](https://hub.docker.com/r/ewsdocker/debian-base/) to include basic X11 client graphics packages to leverage the docker host's display.  
 
 A docker image for [ewsdocker/debian-base-gui](https://hub.docker.com/r/ewsdocker/debian-base-gui/) is available from [ewsdocker](https://hub.docker.com/r/ewsdocker).  
 

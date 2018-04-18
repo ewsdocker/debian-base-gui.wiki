@@ -96,28 +96,6 @@ The following locale is automatically created in the image:
 This setting may be changed in the Dockerfile (using the RUN command) when building a new container from the *earthwalksoftware/debian-base-gui* image,  
 
 ------  
-### The name's too long! (or, how to localize a docker image from a repository)  
-So, rename it to something shorter.  
-
-Pull the image down to the local docker host:  
-
-    docker pull earthwalksoftware/debian-base-gui:latest  
-
-Tag the new image with a shorter name (e.g. - *debian-base-gui:latest*):  
-
-    docker tag earthwalksoftware/debian-base-gui:latest debian-base-gui:latest  
-
-Remove the original image tag:  
-
-    docker rmi earthwalksoftware/debian-base-gui:latest  
-
-View docker images  
-
-    docker images  
-
-The **debian-base-gui:latest** image is now located on the local docker host, and may be referred to as **debian-base-gui**.  
-
-------  
 ### Security concerns  
 This implementation does not do much to *harden* the docker host-container interface.  It is fairly light-weight and intended for use on secure internal and/or external LANs and/or vLANs.  
 

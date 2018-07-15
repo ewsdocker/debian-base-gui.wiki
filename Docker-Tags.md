@@ -21,12 +21,10 @@ The following table shows the relationship between the current **Docker Tag** _n
   </thead>
   <tbody>
     <tr>
-      <td>edge</td>
-      <td>3.0.9</td>
-      <td>9.4</td>
+      <td colspan=3><hr></td>
     </tr>
     <tr>
-      <td>latest</td>
+      <td><b>latest</b></td>
       <td>3.0.9</td>
       <td>9.4</td>
     </tr>
@@ -34,45 +32,37 @@ The following table shows the relationship between the current **Docker Tag** _n
       <td colspan=3><hr></td>
     </tr>
     <tr>
-      <td>3.0.9</td>
+      <td><b>3.0.9</b></td>
       <td>3.0.9</td>
       <td>9.4</td>
     </tr>
     <tr>
-      <td>3.0.8</td>
+      <td><b>3.0.8</b></td>
       <td>3.0.8</td>
       <td>9.4</td>
     </tr>
     <tr>
-      <td>3.0.7</td>
+      <td><b>3.0.7</b></td>
       <td>3.0.7</td>
       <td>9.4</td>
     </tr>
     <tr>
-      <td>3.0.6</td>
+      <td><b>3.0.6</b></td>
       <td>3.0.6</td>
       <td>9.4</td>
     </tr>
     <tr>
+      <td><b>3.0.5</td>
       <td>3.0.5</td>
-      <td>3.0.5</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td><b>3.0.4</b></td>
+      <td>3.0.4</td>
       <td>9.4</td>
     </tr>
     <tr>
       <td colspan=3><hr></td>
-    </tr>
-    <tr>
-      <td>2.0.1</td>
-      <td>2.0.1</td>
-      <td>9.3</td>
-    </tr>
-    <tr>
-      <td colspan=3><hr></td>
-    </tr>
-    <tr>
-      <td>1.0.1</td>
-      <td>9.2</td>
-      <td>9.2</td>
     </tr>
   </tbody>
 </table>  
@@ -80,6 +70,4 @@ The following table shows the relationship between the current **Docker Tag** _n
 **NOTES**:  
   - The GitHub **Master** branch is the source for the Docker **latest** tag.  
   - The **highest numbered** Docker tag (e.g. - _2.0.0_) is the same as the Docker **latest** tag.  
-  - The **9.2** tag is the same as the **1.0.1** tag. 
-  - The **9.3** tag is the same as the **2.0.0** tag.
 

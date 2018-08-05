@@ -1,4 +1,4 @@
-## ewsdocker/debian-base-gui  
+### ewsdocker/debian-base-gui  
 
 **ewsdocker/debian-base-gui** builds upon [ewsdocker/debian-base](https://github.com/ewsdocker/debian-base/wiki/debian-base) to include basic graphical dialog packages and framework setup.  
 
@@ -37,4 +37,4 @@ The following Wiki pages are available:
 ------  
 **[Licensed by Academic Free License v 3.0](https://github.com/ewsdocker/debian-base-gui/wiki/LICENSE)**  
 ____  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki/debian-base-gui)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-base-gui/wiki/QuickStart)  

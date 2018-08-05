@@ -1,7 +1,7 @@
 [Home](https://github.com/ewsdocker/debian-base-gui/wiki)  
 ____  
-[debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki/debian-base-gui)  
-[Creating a container](https://github.com/ewsdocker/debian-base-gui/wiki/CreatingContainer)  
+[Quick Start](https://github.com/ewsdocker/debian-base-gui/wiki/QuickStart)  
+[Bleeding-edge Testing](https://github.com/ewsdocker/debian-base-gui/wiki/EdgeTesting)  
 [Docker Tags](https://github.com/ewsdocker/debian-base-gui/wiki/Docker-Tags)  
 ____  
 [Docker Image](https://hub.docker.com/r/ewsdocker/debian-base-gui/)  

@@ -31,7 +31,5 @@ The following Wiki pages are available:
   - [GitHub Source](https://github.com/ewsdocker/debian-base-gui)  
     + Source for **ewsdocker/debian-base-gui**.  
 
-------  
-**[Licensed by Academic Free License v 3.0](https://github.com/ewsdocker/debian-base-gui/wiki/LICENSE)**  
 ____  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-base-gui/wiki/QuickStart)  

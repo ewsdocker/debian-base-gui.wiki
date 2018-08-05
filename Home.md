@@ -17,14 +17,12 @@ ____
 
 The following Wiki pages are available:  
 
-  - [debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki/debian-base-gui)  
-    + An overview of **debian-base-gui**.  
-
-  - [Creating A Container](https://github.com/ewsdocker/debian-base-gui/wiki/CreatingContainer)  
-    + Creating a container.  
-
+  - [Quick Start](https://github.com/ewsdocker/debian-base-gui/wiki/QuickStart)  
+    + Designed to get the container created and running quickly.  
+  - [Bleeding-edge Testing](https://github.com/ewsdocker/debian-base-gui/wiki/EdgeTesting)  
+    + Evaluating the **edge** version.  
   - [Docker Tags](https://github.com/ewsdocker/debian-base-gui/wiki/Docker-Tags)  
-    + How to understand the Docker Tags.  
+    + About the Docker Tags.  
 
 -----  
 

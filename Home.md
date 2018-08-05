@@ -28,7 +28,6 @@ The following Wiki pages are available:
 
   - [Docker Image](https://hub.docker.com/r/ewsdocker/debian-base-gui/)  
     + Pre-built images.  
-
   - [GitHub Source](https://github.com/ewsdocker/debian-base-gui)  
     + Source for **ewsdocker/debian-base-gui**.  
 

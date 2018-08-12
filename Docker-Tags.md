@@ -19,6 +19,11 @@ The following table shows the relationship between the current **Docker Tag** _n
     </tr>
     <tr>
       <td><b>edge</b></td>
+      <td>9.5.2</td>
+      <td>9.5</td>
+    </tr>
+    <tr>
+      <td><b>9.5.1</b></td>
       <td>9.5.1</td>
       <td>9.5</td>
     </tr>

@@ -9,6 +9,7 @@ debian-base-gui is built on the debian-base docker image, providing a simple GUI
       * [Simple tests](https://github.com/ewsdocker/debian-base-gui/wiki/QuickStart#simple-tests)  
       * [Packages](https://github.com/ewsdocker/debian-base-gui/wiki/QuickStart#packages)  
 
+
 ____  
 ### Installing debian-base-gui  
 
@@ -57,13 +58,15 @@ ____
                --name=debian-base-gui-9.6.3-gtk2 \
            ewsdocker/debian-base-gui:9.6.3-gtk2 lms-setup  
 
-<a anchor="mapping" />
-____  
+<a anchor="mapping"></a>
+
 #### Environment Variables  
 
 The following table shows the setting of container value(s):  
-<ul>
-<table border=1>
+
+<ul>  
+
+<table>
  <thead>
   <tr>
    <th>Container Variable</th>
@@ -87,8 +90,9 @@ The following table shows the setting of container value(s):
 #### Data Volumes  
 Assuming the values shown above, the following table shows the mapping of the <i>docker host directories</i> to the corresponding <i>container volumes</i>:
 
-<ul>
-<table border=1>
+<ul>  
+
+<table>
  <thead>
   <tr>
    <th>Container Volume</th>

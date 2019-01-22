@@ -13,16 +13,14 @@ debian-base-gui is built on the debian-base docker image, providing a simple GUI
 ____  
 ### Installing debian-base-gui  
 
-<ul>  
-
 The following scripts will download the selected debian-base-gui image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
 
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <br />  
 
-  **debian-base-gui:9.6.3**
-  
+  **debian-base-gui:9.6.3**  
+
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
@@ -119,12 +117,9 @@ Assuming the values shown above, the following table shows the mapping of the <i
  </tbody>
 </table>
 </ul>
-</ul>  
 
 ____  
 ### Running debian-base-gui  
-
-<ul>  
 
 After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:
 
@@ -134,7 +129,7 @@ After running the above command script, and using the settings indicated, the do
 ____  
 
 **debian-base-gui:9.6.3**  
-  
+
     docker run -it \
                --rm \
                -e DISPLAY=unix${DISPLAY} \
@@ -178,8 +173,6 @@ ____
                -v ${HOME}/.config/docker/debian-base-gui-9.6.3-gtk2:/root \
                --name=debian-base-gui-9.6.3-gtk2 \
            ewsdocker/debian-base-gui:9.6.3-gtk2 /bin/bash
-
-</ul>  
 
 ____  
 #### Simple tests  

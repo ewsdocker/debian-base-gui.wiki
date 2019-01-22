@@ -199,32 +199,32 @@ ____
 
 Among the additional packages are 
 
-**All branches**  
+All branches  
  
- - **dbus-x11**
- - **dmz-cursor-theme**
- - **file**
- - **fonts-dejavu**
- - **fonts-liberation**
- - **hicolor-icon-theme**
- - **libdbus-glib-1-2**
- - **libglib2.0**
- - **libx11-xcb-dev**
- - **libx11-xcb1**
- - **libxrender1**
- - **libxt6**
- - **xauth**
- - **xz-utils**
+ - dbus-x11
+ - dmz-cursor-theme
+ - file
+ - fonts-dejavu
+ - fonts-liberation
+ - hicolor-icon-theme
+ - libdbus-glib-1-2
+ - libglib2.0
+ - libx11-xcb-dev
+ - libx11-xcb1
+ - libxrender1
+ - libxt6
+ - xauth
+ - xz-utils
 
-**Additional packages included in the gtk3 branch**  
+Additional packages included in the gtk3 branch  
 
- - **libgtk-3-0**  
- - **libgtk-3-bin**  
- - **libgtk-3-common**  
+ - libgtk-3-0  
+ - libgtk-3-bin  
+ - libgtk-3-common  
 
-**Additional packages included in the gtk2 branch**  
+Additional packages included in the gtk2 branch  
 
- - **libgtk2.0-0**  
- - **libgtk2.0-bin**  
- - **libgtk2.0-common**  
+ - libgtk2.0-0  
+ - libgtk2.0-bin  
+ - libgtk2.0-common  
 

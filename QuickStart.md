@@ -18,7 +18,9 @@ The following scripts will download the selected debian-base-gui image, create a
 
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
-**debian-base-gui:9.6.3**
+<br />  
+
+  **debian-base-gui:9.6.3**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
@@ -55,6 +57,7 @@ ____
                --name=debian-base-gui-9.6.3-gtk2 \
            ewsdocker/debian-base-gui:9.6.3-gtk2 lms-setup  
 
+<a anchor="mapping" />
 ____  
 #### Environment Variables  
 

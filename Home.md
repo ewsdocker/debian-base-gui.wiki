@@ -63,7 +63,7 @@ ____
 
 
    * [Getting the source](https://github.com/ewsdocker/debian-base-gui/wiki/Getting#getting)  
-      * [Getting debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki/QuickStart#getting-debian-base-gui)  
+      * [Getting debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki/Getting#getting-debian-base-gui)  
          * [As Git repository](https://github.com/ewsdocker/debian-base-gui/wiki/Getting#as-git-repository)  
          * [As tarball or zip archive](https://github.com/ewsdocker/debian-base-gui/wiki/Getting#as-tarball-or-zip-archive)  
 

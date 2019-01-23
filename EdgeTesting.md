@@ -1,7 +1,7 @@
 ### Bleeding-edge Testing  
 
-      * [Bleeding-edge testing](https://github.com/ewsdocker/debian-base-gui/wiki/EdgeTesting#overview)  
-         * [Installing debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki/EdgeTesting#Installing-debian-base-gui)  
+   * [Bleeding-edge testing](https://github.com/ewsdocker/debian-base-gui/wiki/EdgeTesting#overview)  
+      * [Installing debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki/EdgeTesting#Installing-debian-base-gui)  
 
 ____  
 ### Overview  

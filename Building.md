@@ -1,8 +1,7 @@
 ### Building a debian-base-gui container  
 
-   * **Table of Contents**
-      * [Building the Container](https://github.com/ewsdocker/debian-base-gui/wiki/Building#building-the-container)  
-         * [Build arguments](https://github.com/ewsdocker/debian-base-gui/wiki/Building#build-arguments)  
+   * [Building the Container](https://github.com/ewsdocker/debian-base-gui/wiki/Building#building-the-container)  
+      * [Build arguments](https://github.com/ewsdocker/debian-base-gui/wiki/Building#build-arguments)  
 
 ____  
 #### Building the Container  

@@ -60,20 +60,20 @@ Build arguments are specified in the docker build command using the --build-arg 
       <th>"-gtk2"</th>
       <td>&nbsp;GTK-2</td>
       <td>9.6.3-gtk2</td>
-      <td>9.6.1-gtk2</td>
+      <td>9.6.1</td>
     </tr>
     <tr>  
       <th>"-gtk3"</th>
       <td>&nbsp;GTK-3</td>
       <td>9.6.3-gtk3</td>
-      <td>9.6.1-gtk3</td>
+      <td>9.6.1</td>
     </tr>
    </table>
    </ul>
   </dd>
 
  <dt>ARG_GUI_VERS</dt>
-  <dd>version of debian-base-gui (9.6.1)</dd>
+  <dd>version of debian-base (9.6.1)</dd>
 
 </dl>
 </ul> 

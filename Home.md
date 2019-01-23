@@ -4,7 +4,7 @@ debian-base-gui builds upon [debian-base](https://github.com/ewsdocker/debian-ba
 
 Now with support branches for GTK-3 and GTK-2 versions.
 
-<table border=1>  
+<table>  
  <thead>  
   <tr>  
    <th>Docker Tag</th>  
@@ -81,21 +81,4 @@ ____
    
 
    * [License](https://github.com/ewsdocker/debian-base-gui/wiki/LICENSE)
-
-____  
-The following Wiki pages are available:  
-
-  - [Quick Start](https://github.com/ewsdocker/debian-base-gui/wiki/QuickStart)  
-    + Designed to get the container created and running quickly.  
-  - [Bleeding-edge Testing](https://github.com/ewsdocker/debian-base-gui/wiki/EdgeTesting)  
-    + Evaluating the edge version.  
-  - [Docker Tags](https://github.com/ewsdocker/debian-base-gui/wiki/Docker-Tags)  
-    + About the Docker Tags.  
-
------  
-
-  - [Docker Image](https://hub.docker.com/r/ewsdocker/debian-base-gui/)  
-    + Pre-built images.  
-  - [GitHub Source](https://github.com/ewsdocker/debian-base-gui)  
-    + Source for debian-base-gui.  
 

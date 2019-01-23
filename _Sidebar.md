@@ -1,6 +1,8 @@
 [Home](https://github.com/ewsdocker/debian-base-gui/wiki)  
 ____  
 [Quick Start](https://github.com/ewsdocker/debian-base-gui/wiki/QuickStart)  
+[Getting debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki/Getting)  
+[Building debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki/Building)  
 [Bleeding-edge Testing](https://github.com/ewsdocker/debian-base-gui/wiki/EdgeTesting)  
 [Docker Tags](https://github.com/ewsdocker/debian-base-gui/wiki/Docker-Tags)  
 ____  

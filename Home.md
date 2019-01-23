@@ -68,15 +68,19 @@ ____
          * [As tarball or zip archive](https://github.com/ewsdocker/debian-base-gui/wiki/Getting#as-tarball-or-zip-archive)  
 
 
-   * [Building the Container](https://github.com/ewsdocker/debian-base-gui/wiki/Building#building-the-container) 
-      * [Build arguments](https://github.com/ewsdocker/debian-base-gui/wiki/Building#build-arguments) 
+   * [Building the Container](https://github.com/ewsdocker/debian-base-gui/wiki/Building#building-the-container)  
+      * [Build arguments](https://github.com/ewsdocker/debian-base-gui/wiki/Building#build-arguments)  
 
 
-   * [Docker Tags](https://github.com/ewsdocker/debian-base-gui/wiki/DockerTags)  
-      * [Docker Tag History](https://github.com/ewsdocker/debian-base-gui/wiki/DockerTags#docker-tag-history)
+   * [Bleeding-edge testing](https://github.com/ewsdocker/debian-base-gui/wiki/EdgeTesting#overview)  
+      * [Installing debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki/EdgeTesting#Installing-debian-base-gui)  
+
+
+   * [Docker Tags](https://github.com/ewsdocker/debian-base-gui/wiki/Docker-Tags)  
+      * [Docker Tag History](https://github.com/ewsdocker/debian-base-gui/wiki/Docker-Tags#docker-tag-history)
    
 
-   * [License](https://github.com/ewsdocker/debian-base-gui/wiki/License)
+   * [License](https://github.com/ewsdocker/debian-base-gui/wiki/LICENSE)
 
 ____  
 The following Wiki pages are available:  

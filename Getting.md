@@ -50,11 +50,11 @@ Get the current source (no development history) from GitHub:
   <ol type="a">
    <li>tarball:
 
-    wget https://github.com/ewsdocker/debian-base-gui/archive/debian-base-gui-9.6.3.tar.gz  
+    wget https://github.com/ewsdocker/debian-base-gui/archive/debian-base-gui-9.6.4.tar.gz  
    </li>
    <li>zip-file:
 
-    wget https://github.com/ewsdocker/debian-base-gui/archive/debian-base-gui-9.6.3.zip  
+    wget https://github.com/ewsdocker/debian-base-gui/archive/debian-base-gui-9.6.4.zip  
    </li>  
   </ol>
  </li>
@@ -64,11 +64,11 @@ Get the current source (no development history) from GitHub:
   <ol type="a">
    <li>tarball:
  
-    tar -xvf debian-base-gui-9.6.3.tar.gz  
+    tar -xvf debian-base-gui-9.6.4.tar.gz  
    </li>
    <li>zip-file:  
 
-    unzip debian-base-gui-9.6.3.zip
+    unzip debian-base-gui-9.6.4.zip
    </li>  
   </ol>
  </li>
@@ -78,11 +78,11 @@ Get the current source (no development history) from GitHub:
   <ol type="a">
    <li>tarball:
  
-    rm debian-base-gui-9.6.3.tar.gz  
+    rm debian-base-gui-9.6.4.tar.gz  
    </li>
    <li>zip-file:  
 
-    rm debian-base-gui-9.6.3.zip
+    rm debian-base-gui-9.6.4.zip
    </li>  
   </ol>
  </li>

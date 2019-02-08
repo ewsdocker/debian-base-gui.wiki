@@ -1,4 +1,4 @@
-### debian-base-gui:9.6.3  
+### debian-base-gui:9.6.4  
 
 debian-base-gui builds upon [debian-base](https://github.com/ewsdocker/debian-base/wiki/debian-base) to include basic graphical dialog packages and framework setup.  
 
@@ -14,17 +14,17 @@ Now with support branches for GTK-3 and GTK-2 versions.
  </thead>  
  <tbody>  
   <tr>  
-   <th>&nbsp;9.6.3&nbsp;</th>  
+   <th>&nbsp;9.6.4&nbsp;</th>  
    <th>&nbsp;master&nbsp;</th>
    <td>&nbsp;basic debian-base-gui without <i>gtk</i>/<i>qt</i> support&nbsp;</td>  
   </tr>  
   <tr>  
-   <th>&nbsp;9.6.3-gtk3&nbsp;</th>  
+   <th>&nbsp;9.6.4-gtk3&nbsp;</th>  
    <th>&nbsp;gtk3&nbsp;</th>
    <td>&nbsp;with <i>gtk3</i> support&nbsp;</td>  
   </tr>  
   <tr>  
-   <th>&nbsp;9.6.3-gtk2&nbsp;</th>  
+   <th>&nbsp;9.6.4-gtk2&nbsp;</th>  
    <th>&nbsp;gtk2&nbsp;</th>
    <td>&nbsp;with <i>gtk2</i> support&nbsp;</td>  
   </tr>  
@@ -33,9 +33,9 @@ Now with support branches for GTK-3 and GTK-2 versions.
   
 ____  
 #### GitHub Current Source is EDGE
-The _9.6.3_ version is now under development. It will show itself as _EDGE_ in [Docker Tags](https://hub.docker.com/r/ewsdocker/debian-base-gui/tags/).  The _9.6.3_ and _EDGE_ tags are development versions of GitHub source and debian-base-gui Docker image, respectively.  
+The _9.6.5_ version is now under development. It will show itself as _EDGE_ in [Docker Tags](https://hub.docker.com/r/ewsdocker/debian-base-gui/tags/).  The _9.6.5_ and _EDGE_ tags are development versions of GitHub source and debian-base-gui Docker image, respectively.  
 
-Documentation for the _9.6.3_ release is available through the [debian-base-gui Wiki](https://github.com/ewsdocker/debian-base-gui/wiki).  
+Documentation for the _9.6.4_ release is available through the [debian-base-gui Wiki](https://github.com/ewsdocker/debian-base-gui/wiki).  
 
 ____  
 <table>

@@ -23,15 +23,20 @@ The following table shows the relationship between the current **Docker Tag** _n
     <tr><th colspan=3><br>NO GTK<br><br></th></tr>
     <tr>
       <th><b>edge</b></th>
-      <td>9.6.1</td>
+      <td>9.6.2</td>
       <td>9.6</td>
     </tr>
     <tr>
-      <th><b>9.6.3</b></th>
-      <td>9.6.1</td>
+      <th><b>9.6.4</b></th>
+      <td>9.6.2</td>
       <td>9.6</td>
     </tr>
     <tr><th colspan=3>&nbsp;</th></tr>
+    <tr>
+      <th><b>9.6.4</b></th>
+      <td>9.6.2</td>
+      <td>9.6</td>
+    </tr>
     <tr>
       <th><b>9.6.3</b></th>
       <td>9.6.1</td>
@@ -76,7 +81,18 @@ The following table shows the relationship between the current **Docker Tag** _n
     <tr><th colspan=3><br>GTK-3<br><br></th></tr>
     <tr>
       <th><b>edge-gtk3</b></th>
-      <td>9.6.1</td>
+      <td>9.6.2</td>
+      <td>9.6</td>
+    </tr>
+    <tr>
+      <th><b>9.6.4-gtk3</b></th>
+      <td>9.6.2</td>
+      <td>9.6</td>
+    </tr>
+    <tr><th colspan=3>&nbsp;</th></tr>
+    <tr>
+      <th><b>9.6.4-gtk3</b></th>
+      <td>9.6.2</td>
       <td>9.6</td>
     </tr>
     <tr>
@@ -84,7 +100,6 @@ The following table shows the relationship between the current **Docker Tag** _n
       <td>9.6.1</td>
       <td>9.6</td>
     </tr>
-    <tr><th colspan=3>&nbsp;</th></tr>
     <tr>
       <th><b>9.6.2-gtk3</b></th>
       <td>9.6.1</td>
@@ -124,7 +139,18 @@ The following table shows the relationship between the current **Docker Tag** _n
     <tr><th colspan=3><br>GTK-2<br><br></th></tr>
     <tr>
       <th><b>edge-gtk2</b></th>
-      <td>9.6.1</td>
+      <td>9.6.2</td>
+      <td>9.6</td>
+    </tr>
+    <tr>
+      <th><b>9.6.4-gtk2</b></th>
+      <td>9.6.2</td>
+      <td>9.6</td>
+    </tr>
+    <tr><th colspan=3>&nbsp;</th></tr>
+    <tr>
+      <th><b>9.6.4-gtk2</b></th>
+      <td>9.6.2</td>
       <td>9.6</td>
     </tr>
     <tr>
@@ -132,7 +158,6 @@ The following table shows the relationship between the current **Docker Tag** _n
       <td>9.6.1</td>
       <td>9.6</td>
     </tr>
-    <tr><th colspan=3>&nbsp;</th></tr>
     <tr>
       <th><b>9.6.2-gtk2</b></th>
       <td>9.6.1</td>

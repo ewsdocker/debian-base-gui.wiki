@@ -19,42 +19,42 @@ The <i>default</i> values will install all directories and contents in the <b>do
 
 <br />  
 
-  **debian-base-gui:9.6.3**  
+  **debian-base-gui:9.6.4**  
 
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-base-gui-9.6.3:/root \
-               --name=debian-base-gui-9.6.3 \
-           ewsdocker/debian-base-gui:9.6.3 lms-setup  
+               -v ${HOME}/.config/docker/debian-base-gui-9.6.4:/root \
+               --name=debian-base-gui-9.6.4 \
+           ewsdocker/debian-base-gui:9.6.4 lms-setup  
 
 ____  
 
-**debian-base-gui:9.6.3-gtk3**
+**debian-base-gui:9.6.4-gtk3**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-base-gui-9.6.3-gtk3:/root \
-               --name=debian-base-gui-9.6.3-gtk3 \
-           ewsdocker/debian-base-gui:9.6.3-gtk3 lms-setup  
+               -v ${HOME}/.config/docker/debian-base-gui-9.6.4-gtk3:/root \
+               --name=debian-base-gui-9.6.4-gtk3 \
+           ewsdocker/debian-base-gui:9.6.4-gtk3 lms-setup  
 
 ____  
 
-**debian-base-gui:9.6.3-gtk2**
+**debian-base-gui:9.6.4-gtk2**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-base-gui-9.6.3-gtk2:/root \
-               --name=debian-base-gui-9.6.3-gtk2 \
-           ewsdocker/debian-base-gui:9.6.3-gtk2 lms-setup  
+               -v ${HOME}/.config/docker/debian-base-gui-9.6.4-gtk2:/root \
+               --name=debian-base-gui-9.6.4-gtk2 \
+           ewsdocker/debian-base-gui:9.6.4-gtk2 lms-setup  
 
 <a anchor="mapping"></a>
 
@@ -112,7 +112,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <th>&nbsp;/root&nbsp;</th>
-   <td>~/.config/docker/debian-base-9.6.3</td>
+   <td>~/.config/docker/debian-base-9.6.4</td>
   </tr>
  </tbody>
 </table>
@@ -128,7 +128,7 @@ After running the above command script, and using the settings indicated, the do
 
 ____  
 
-**debian-base-gui:9.6.3**  
+**debian-base-gui:9.6.4**  
 
     docker run -it \
                --rm \
@@ -137,14 +137,14 @@ ____
                -v /tmp/.docker.xauth:/tmp/.docker.xauth \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/workspace-base-9.6.3:/workspace \
-               -v ${HOME}/.config/docker/debian-base-gui-9.6.3:/root \
-               --name=debian-base-gui-9.6.3 \
-           ewsdocker/debian-base-gui:9.6.3 /bin/bash
+               -v ${HOME}/workspace-base-9.6.4:/workspace \
+               -v ${HOME}/.config/docker/debian-base-gui-9.6.4:/root \
+               --name=debian-base-gui-9.6.4 \
+           ewsdocker/debian-base-gui:9.6.4 /bin/bash
 
 ____  
 
-**debian-base-gui:9.6.3-gtk3**  
+**debian-base-gui:9.6.4-gtk3**  
   
     docker run -it \
                --rm \
@@ -153,14 +153,14 @@ ____
                -v /tmp/.docker.xauth:/tmp/.docker.xauth \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/workspace-base-9.6.3-gtk3:/workspace \
-               -v ${HOME}/.config/docker/debian-base-gui-9.6.3-gtk3:/root \
-               --name=debian-base-gui-9.6.3-gtk3 \
-           ewsdocker/debian-base-gui:9.6.3-gtk3 /bin/bash
+               -v ${HOME}/workspace-base-9.6.4-gtk3:/workspace \
+               -v ${HOME}/.config/docker/debian-base-gui-9.6.4-gtk3:/root \
+               --name=debian-base-gui-9.6.4-gtk3 \
+           ewsdocker/debian-base-gui:9.6.4-gtk3 /bin/bash
 
 ____  
 
-**debian-base-gui:9.6.3-gtk2**  
+**debian-base-gui:9.6.4-gtk2**  
   
     docker run -it \
                --rm \
@@ -169,16 +169,16 @@ ____
                -v /tmp/.docker.xauth:/tmp/.docker.xauth \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/workspace-base-9.6.3-gtk2:/workspace \
-               -v ${HOME}/.config/docker/debian-base-gui-9.6.3-gtk2:/root \
-               --name=debian-base-gui-9.6.3-gtk2 \
-           ewsdocker/debian-base-gui:9.6.3-gtk2 /bin/bash
+               -v ${HOME}/workspace-base-9.6.4-gtk2:/workspace \
+               -v ${HOME}/.config/docker/debian-base-gui-9.6.4-gtk2:/root \
+               --name=debian-base-gui-9.6.4-gtk2 \
+           ewsdocker/debian-base-gui:9.6.4-gtk2 /bin/bash
 
 ____  
 #### Simple tests  
 **Test 1**  
 
-Copy the docker command above (*Creating a container*) and paste it into a docker host command line to create a temporary docker container named debian-base-gui-9.6.3.  At the *bash* prompt (**#**), enter the following command:  
+Copy the docker command above (*Creating a container*) and paste it into a docker host command line to create a temporary docker container named debian-base-gui-9.6.4.  At the *bash* prompt (**#**), enter the following command:  
 
     apt-get update
     apt-get install mousepad  

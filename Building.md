@@ -37,7 +37,7 @@ Build arguments are specified in the docker build command using the --build-arg 
 <dl>
 
  <dt>ARG_VERSION</dt>
-  <dd>version of the debian-base-gui (9.6.3)</dd>
+  <dd>version of the debian-base-gui (9.6.4)</dd>
 
  <dt>ARG_VERS_EXT</dt>
   <dd>version extension of debian-base-gui to build  
@@ -53,27 +53,27 @@ Build arguments are specified in the docker build command using the --build-arg 
     <tr>
       <th>&nbsp;</th>
       <td>&nbsp;master</td>
-      <td>9.6.3</td>
-      <td>9.6.1</td>
+      <td>9.6.4</td>
+      <td>9.6.2</td>
     </tr>  
     <tr>
       <th>"-gtk2"</th>
       <td>&nbsp;GTK-2</td>
-      <td>9.6.3-gtk2</td>
-      <td>9.6.1</td>
+      <td>9.6.4-gtk2</td>
+      <td>9.6.2</td>
     </tr>
     <tr>  
       <th>"-gtk3"</th>
       <td>&nbsp;GTK-3</td>
-      <td>9.6.3-gtk3</td>
-      <td>9.6.1</td>
+      <td>9.6.4-gtk3</td>
+      <td>9.6.2</td>
     </tr>
    </table>
    </ul>
   </dd>
 
- <dt>ARG_GUI_VERS</dt>
-  <dd>version of debian-base (9.6.1)</dd>
+ <dt>ARG_BASE_VERS</dt>
+  <dd>version of debian-base (9.6.2)</dd>
 
 </dl>
 </ul> 
@@ -85,7 +85,7 @@ on the docker host:
 
   cd to the directory containing debian-base-gui Dockerfile
 
-    docker build -t ewsdocker/debian-base-gui:9.6.3-gtk3 \
+    docker build -t ewsdocker/debian-base-gui:9.6.4-gtk3 \
                  --build-arg ARG_VERSION="-gtk3" \
                  --build-arg ARG_SOURCE=http://alpine-nginx-pkgcache \
                  --network=pkgnet .
@@ -98,7 +98,7 @@ kaptain source repository:
 <ul>  
    cd to the directory containing debian-base-gui Dockerfile
 
-     docker build -t ewsdocker/debian-base-gui:9.6.3 .
+     docker build -t ewsdocker/debian-base-gui:9.6.4 .
 
 </ul>  
 </ul>   
